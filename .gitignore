@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# environment
+.env
+
+# _pycache_
+__pycache__/
+
+# dummy app
+app1.py
+
+# reference data
+store.db
+
+# uv lock file
+uv.lock
+
+# jupyter checkpoints
+.ipynb_checkpoints/
+
+
